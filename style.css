@@ -302,6 +302,7 @@ a:hover { color: var(--navy); }
 /* Campus map */
 .campus-map { margin: 26px 0 0; }
 .campus-map svg { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(20,20,58,.14); }
+.campus-map img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(20,20,58,.14); }
 .campus-map figcaption { margin-top: 8px; font-size: .88rem; color: var(--muted); }
 .m-sea { fill: #2C5F8C; font-size: 16px; font-style: italic; }
 .m-road { fill: #6B6656; font-size: 12px; font-weight: 600; }
