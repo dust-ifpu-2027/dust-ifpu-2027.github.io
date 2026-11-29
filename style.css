@@ -196,7 +196,7 @@ a:hover { color: var(--navy); }
 .people .mail { display: block; font-size: .9rem; margin-top: 2px; }
 .local-head { margin-top: 36px; }
 .people.names { columns: 2; column-gap: 32px; }
-.people.names li { break-inside: avoid; padding: 7px 0; font-weight: 500; }
+.people.names li { break-inside: avoid; padding: 8px 0; }
 @media (max-width: 520px) { .people.names { columns: 1; } }
 
 /* placeholders: visible on purpose until filled in */

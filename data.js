@@ -22,25 +22,25 @@ window.SITE = {
     { name: "Chiara Feruglio", affiliation: ["INAF – Osservatorio Astronomico di Trieste"] }
   ],
 
-  // Participants (names only), shown in alphabetical order by surname as listed here
+  // Participants, in alphabetical order by surname: { name, affiliation }
   participants: [
-    "Hiddo Algera",
-    "Caleb Choban",
-    "Ilse De Looze",
-    "Andreas Faisst",
-    "Ismael García-Bernete",
-    "Giuliano Lorenzon",
-    "Allison Man",
-    "Kosei Matsumoto",
-    "Jed McKinney",
-    "Lorenzo Napolitano",
-    "Pablo G. Pérez-González",
-    "Curro Rodríguez-Montero",
-    "Lucie Rowland",
-    "Irene Shivaei",
-    "Laura Sommovigo",
-    "Aswin Vijayan",
-    "Joris Witstok"
+    { name: "Hiddo Algera",            affiliation: "ASIAA, Taipei" },
+    { name: "Ilse De Looze",           affiliation: "Ghent University" },
+    { name: "Andreas Faisst",          affiliation: "Caltech / IPAC" },
+    { name: "Ismael García-Bernete",   affiliation: "Centro de Astrobiología (CAB), Madrid" },
+    { name: "Giuliano Lorenzon",       affiliation: "National Centre for Nuclear Research, Warsaw" },
+    { name: "Allison Man",             affiliation: "University of British Columbia" },
+    { name: "Kosei Matsumoto",         affiliation: "Ghent University" },
+    { name: "Jed McKinney",            affiliation: "University of Texas at Austin" },
+    { name: "Ambra Nanni",             affiliation: "National Centre for Nuclear Research, Warsaw" },
+    { name: "Lorenzo Napolitano",      affiliation: "INAF – Osservatorio Astronomico di Roma" },
+    { name: "Lara Pantoni",            affiliation: "Ghent University" },
+    { name: "Curro Rodríguez-Montero", affiliation: "Kavli Institute for Cosmological Physics, University of Chicago" },
+    { name: "Lucie Rowland",           affiliation: "Leiden Observatory" },
+    { name: "Irene Shivaei",           affiliation: "Centro de Astrobiología (CAB), Madrid" },
+    { name: "Laura Sommovigo",         affiliation: "Columbia University" },
+    { name: "Aswin Vijayan",           affiliation: "University of Sussex" },
+    { name: "Joris Witstok",           affiliation: "Cosmic Dawn Center (DAWN), Copenhagen" }
   ],
 
   // Abstract submission

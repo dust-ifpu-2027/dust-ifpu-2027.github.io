@@ -44,7 +44,15 @@
     if (!S.participants || !S.participants.length) {
       var li = el("li"); li.appendChild(tbd("The list of participants will be published soon.")); pl.appendChild(li);
     } else {
-      S.participants.forEach(function (n) { pl.appendChild(el("li", null, n)); });
+      S.participants.forEach(function (p) {
+        var li = el("li");
+        if (typeof p === "string") { li.appendChild(el("span", "name", p)); }
+        else {
+          li.appendChild(el("span", "name", p.name));
+          if (p.affiliation) li.appendChild(el("span", "aff", p.affiliation));
+        }
+        pl.appendChild(li);
+      });
     }
   }
 
