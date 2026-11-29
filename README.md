@@ -13,3 +13,7 @@ Served with GitHub Pages from the `main` branch: plain HTML/CSS/JS, no build ste
 | `style.css` | Look and feel. Colours are sampled from the poster and defined at the top. |
 | `script.js` | Fills the page from `data.js`; no need to touch it. |
 | `images/` | `scene.svg` (vector illustration taken from the poster), `poster.png` (full poster at 2520×3564, downloadable) and `poster-og.jpg` (link preview image). |
+
+## Updating
+
+After changing `data.js`, `style.css` or `script.js`, bump the `?v=` number on their links at the top and bottom of `index.html` (e.g. the current date and time). Browsers cache these files for ~10 minutes; the new number forces them to fetch the latest version.
