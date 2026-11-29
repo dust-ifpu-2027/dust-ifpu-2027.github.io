@@ -57,11 +57,11 @@
   }
 
   var fo = document.getElementById("facts-organizers");
-  (S.organizers || []).forEach(function (p) { fo.appendChild(el("li", null, p.name)); });
+  if (fo) (S.organizers || []).forEach(function (p) { fo.appendChild(el("li", null, p.name)); });
 
   // Footer contacts
   var fc = document.getElementById("footer-contacts");
-  (S.organizers || []).forEach(function (p) {
+  if (fc) (S.organizers || []).forEach(function (p) {
     if (!p.email) return;
     var li = el("li"); li.appendChild(mail(p.email)); fc.appendChild(li);
   });
@@ -79,7 +79,7 @@
 
   // Schedule
   var days = document.getElementById("days");
-  (S.schedule || []).forEach(function (d) {
+  if (days) (S.schedule || []).forEach(function (d) {
     var box = el("div", "day");
     var head = el("div", "day-head");
     head.appendChild(el("span", "d", d.day));
