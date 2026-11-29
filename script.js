@@ -73,6 +73,8 @@
     var a = el("a", null, "Open the submission form ↗");
     a.href = A.formUrl; a.target = "_blank"; a.rel = "noopener";
     fill("abs-form", a);
+    var sb = document.getElementById("btn-submit");
+    if (sb) { sb.href = A.formUrl; sb.target = "_blank"; sb.rel = "noopener"; }
   } else {
     fill("abs-form", tbd("link will be posted here"));
   }
