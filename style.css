@@ -240,6 +240,9 @@ a:hover { color: var(--navy); }
 .card { background: #fff; border-radius: 14px; padding: 22px 24px; border-top: 5px solid var(--sea); }
 .card:nth-child(3n+2) { border-top-color: var(--sand); }
 .card:nth-child(3n) { border-top-color: var(--navy); }
+.card.wide { grid-column: span 2; }
+.card.full { grid-column: 1 / -1; }
+@media (max-width: 600px) { .card.wide { grid-column: auto; } }
 .card h3 { font-family: var(--display); font-weight: 400; font-size: 1.7rem; margin: 0 0 8px; color: var(--navy); letter-spacing: .03em; }
 .card p { margin: 0 0 10px; }
 .card p:last-child { margin-bottom: 0; }
