@@ -280,3 +280,36 @@ a:hover { color: var(--navy); }
 .fare { margin: 20px 0 0; }
 .small-btn { padding: 7px 14px; font-size: .88rem; }
 .nav a[aria-current="page"] { color: #fff; text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 2px; }
+
+/* Vertical info blocks (travel page) */
+.info { max-width: 900px; }
+.block { display: grid; grid-template-columns: 220px 1fr; gap: 8px 32px; padding: 22px 0; border-top: 1px solid rgba(20,20,58,.14); }
+.block h3 { font-family: var(--display); font-weight: 400; font-size: 1.6rem; line-height: 1.05; margin: 0; color: var(--navy); letter-spacing: .02em; }
+.block p { margin: 0 0 10px; }
+.block p:last-child { margin-bottom: 0; }
+.block .plain { margin: 0 0 12px; }
+.block .plain:last-child { margin-bottom: 0; }
+.block.highlight { background: #fff; border-top: 0; border-radius: 14px; padding: 22px 24px; margin-top: 14px; }
+.tag { font-size: .72rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--deep); margin: 0 0 6px !important; }
+.tag.muted { color: var(--muted); margin-top: 16px !important; }
+.route { list-style: none; padding: 0; margin: 0 0 16px; counter-reset: r; }
+.route li { position: relative; padding: 0 0 14px 40px; counter-increment: r; }
+.route li::before { content: counter(r); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%; background: var(--navy); color: #fff; font-size: .8rem; font-weight: 600; display: grid; place-items: center; }
+.route li:not(:last-child)::after { content: ""; position: absolute; left: 12px; top: 30px; bottom: 4px; width: 2px; background: var(--sky); }
+.warn { background: #FBE6CC; padding: 10px 14px; border-radius: 10px; }
+@media (max-width: 640px) { .block { grid-template-columns: 1fr; } }
+
+/* Campus map */
+.campus-map { margin: 26px 0 0; }
+.campus-map svg { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid rgba(20,20,58,.14); }
+.campus-map figcaption { margin-top: 8px; font-size: .88rem; color: var(--muted); }
+.m-sea { fill: #2C5F8C; font-size: 16px; font-style: italic; }
+.m-road { fill: #6B6656; font-size: 12px; font-weight: 600; }
+.m-main { fill: #8A5A2B; font-size: 14px; font-weight: 600; letter-spacing: .04em; }
+.m-bus text { fill: #fff; font-size: 9px; font-weight: 700; }
+.m-l1 { fill: #fff; font-family: var(--display); font-size: 22px; letter-spacing: .06em; }
+.m-l2 { fill: var(--sand); font-size: 12px; font-weight: 600; }
+.m-l3 { fill: #fff; font-size: 12px; font-weight: 600; }
+.m-l4 { fill: var(--navy); font-size: 12px; font-weight: 600; }
+.m-dir { fill: var(--navy); font-size: 13px; font-weight: 600; }
+.m-n { fill: var(--navy); font-size: 12px; font-weight: 700; }

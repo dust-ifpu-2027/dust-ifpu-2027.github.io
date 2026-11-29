@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Travel &amp; accommodation · Dusty Mysteries · IFPU Focus Week 2027</title>
-  <meta name="description" content="How to reach Trieste and IFPU, local transport and accommodation for the IFPU focus week, 1–5 March 2027.">
+  <title>Travel &amp; local information · Dusty Mysteries · IFPU Focus Week 2027</title>
+  <meta name="description" content="How to reach Trieste and IFPU, the campus, local transport and accommodation for the IFPU focus week, 1–5 March 2027.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-12 -12 24 24'%3E%3Crect x='-12' y='-12' width='24' height='24' rx='5' fill='%2314143A'/%3E%3Cpolygon points='0,-8 6.93,-4 6.93,4 0,8 -6.93,4 -6.93,-4' fill='none' stroke='%23F2C49A' stroke-width='2'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=202611292100">
+  <link rel="stylesheet" href="style.css?v=202611292230">
 </head>
 <body>
 
@@ -34,111 +34,208 @@
     <section class="page-hero">
       <div class="wrap">
         <p class="crumb"><a href="index.html">← Back to the main page</a></p>
-        <h1>Travel &amp; accommodation</h1>
-        <p class="page-sub">How to reach Trieste and IFPU, getting around locally, and where you will stay.</p>
+        <h1>Travel &amp; local information</h1>
+        <p class="page-sub">How to reach Trieste and IFPU, the campus, getting around locally, and accommodation.</p>
         <p class="jump">
-          <a class="btn" href="#to-trieste">Getting to Trieste</a>
+          <a class="btn" href="#campus">Venue &amp; campus</a>
+          <a class="btn ghost" href="#to-trieste">Getting to Trieste</a>
           <a class="btn ghost" href="#to-ifpu">Getting to IFPU</a>
           <a class="btn ghost" href="#accommodation">Accommodation</a>
         </p>
       </div>
     </section>
 
-    <!-- VENUE -->
-    <section class="section">
-      <div class="wrap venue-grid">
-        <div>
-          <h2 class="section-title">Venue</h2>
-          <p><strong>IFPU</strong> – Institute for Fundamental Physics of the Universe<br>
-             Via Beirut 2, 34151 Trieste, Italy<br>
-             Miramare campus, on the coast north-west of the city centre.</p>
-          <p><a href="https://www.google.com/maps/search/?api=1&amp;query=IFPU+Via+Beirut+2+Trieste" target="_blank" rel="noopener">Open in Google Maps ↗</a></p>
+    <!-- VENUE & CAMPUS -->
+    <section id="campus" class="section">
+      <div class="wrap info">
+        <h2 class="section-title">Venue &amp; campus</h2>
+
+        <div class="block">
+          <h3>Venue</h3>
+          <div>
+            <p><strong>IFPU</strong> – Institute for Fundamental Physics of the Universe<br>
+               Via Beirut 2, 34151 Trieste, Italy (Miramare campus)</p>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=IFPU+Via+Beirut+2+Trieste" target="_blank" rel="noopener">Open in Google Maps ↗</a></p>
+          </div>
         </div>
-        <div class="map">
-          <iframe title="Map of IFPU, Via Beirut 2, Trieste" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                  src="https://www.google.com/maps?q=IFPU,+Via+Beirut+2,+34151+Trieste&amp;z=14&amp;output=embed"></iframe>
+
+        <div class="block">
+          <h3>Lunch</h3>
+          <div>
+            <p>Lunch will be served at the <strong>ICTP canteen</strong>, a short walk from IFPU (dashed route on the map).</p>
+          </div>
         </div>
+
+        <figure class="campus-map">
+          <svg viewBox="0 0 800 600" role="img" aria-label="Schematic map of the Miramare campus: IFPU, the ICTP building with the canteen, the walking route between them, Via Beirut, Viale Miramare and two bus stops on it, with the sea to the south-west.">
+            <rect width="800" height="600" fill="#F7EEDF"/>
+            <!-- greenery -->
+            <g fill="#DCE8CF">
+              <ellipse cx="120" cy="250" rx="110" ry="140"/>
+              <ellipse cx="460" cy="380" rx="120" ry="70"/>
+              <ellipse cx="700" cy="330" rx="110" ry="120"/>
+              <ellipse cx="560" cy="60" rx="140" ry="60"/>
+              <ellipse cx="200" cy="480" rx="90" ry="40"/>
+            </g>
+            <!-- sea -->
+            <path d="M 0 470 C 90 500 170 545 230 600 L 0 600 Z" fill="#9CCFDC"/>
+            <text x="40" y="565" class="m-sea">Adriatic Sea</text>
+            <!-- coast road -->
+            <path d="M 0 440 C 100 470 190 520 250 600" fill="none" stroke="#FFFFFF" stroke-width="7"/>
+            <!-- Via Beirut -->
+            <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path id="beirut" d="M 258 365 C 240 310 240 262 275 234 C 315 202 380 216 440 216 C 530 216 610 166 720 150" stroke="#C9C2B2" stroke-width="13"/>
+              <path d="M 440 216 C 480 240 525 246 575 262 C 650 292 665 342 625 386 C 605 410 585 445 578 495" stroke="#C9C2B2" stroke-width="13"/>
+              <path d="M 258 365 C 240 310 240 262 275 234 C 315 202 380 216 440 216 C 530 216 610 166 720 150" stroke="#FFFFFF" stroke-width="8"/>
+              <path d="M 440 216 C 480 240 525 246 575 262 C 650 292 665 342 625 386 C 605 410 585 445 578 495" stroke="#FFFFFF" stroke-width="8"/>
+            </g>
+            <text class="m-road" transform="translate(520 204) rotate(-6)">Via Beirut</text>
+            <text class="m-road" transform="translate(648 330) rotate(-70)">Via Beirut</text>
+            <!-- Viale Miramare (main road) -->
+            <path d="M 60 0 C 90 160 170 300 300 390 C 420 470 600 520 800 590" fill="none" stroke="#E6B98C" stroke-width="22" stroke-linecap="round"/>
+            <path d="M 60 0 C 90 160 170 300 300 390 C 420 470 600 520 800 590" fill="none" stroke="#F2C49A" stroke-width="16" stroke-linecap="round"/>
+            <text class="m-main" transform="translate(152 226) rotate(58)">Viale Miramare</text>
+            <!-- ICTP building -->
+            <g transform="translate(330 105) rotate(28)">
+              <rect x="-95" y="-52" width="190" height="104" rx="6" fill="#FFFFFF" stroke="#14143A" stroke-width="2.5"/>
+            </g>
+            <!-- IFPU building -->
+            <g transform="translate(558 318) rotate(16)">
+              <rect x="-50" y="-38" width="100" height="76" rx="6" fill="#2C5F8C" stroke="#14143A" stroke-width="2.5"/>
+            </g>
+            <!-- walking route -->
+            <path d="M 520 305 C 480 305 432 296 406 272 C 386 252 380 226 379 198" fill="none" stroke="#C47A55" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/>
+            <circle cx="379" cy="194" r="5" fill="#C47A55"/>
+            <!-- bus stops -->
+            <g class="m-bus">
+              <circle cx="438" cy="458" r="15" fill="#14143A"/>
+              <text x="438" y="463.5" text-anchor="middle">BUS</text>
+              <circle cx="738" cy="566" r="15" fill="#14143A"/>
+              <text x="738" y="571.5" text-anchor="middle">BUS</text>
+            </g>
+            <!-- labels -->
+            <g class="m-label">
+              <rect x="150" y="160" width="148" height="50" rx="8" fill="#14143A"/>
+              <text x="224" y="181" text-anchor="middle" class="m-l1">ICTP</text>
+              <text x="224" y="200" text-anchor="middle" class="m-l2">Lunch · canteen</text>
+
+              <rect x="600" y="210" width="98" height="34" rx="8" fill="#14143A"/>
+              <text x="649" y="232" text-anchor="middle" class="m-l1">IFPU</text>
+
+              <rect x="388" y="318" width="96" height="26" rx="13" fill="#C47A55"/>
+              <text x="436" y="335" text-anchor="middle" class="m-l3">To lunch</text>
+
+              <rect x="456" y="474" width="102" height="26" rx="13" fill="#FFFFFF" stroke="#14143A" stroke-width="1.5"/>
+              <text x="507" y="491" text-anchor="middle" class="m-l4">Bus stops</text>
+            </g>
+            <text x="790" y="548" text-anchor="end" class="m-dir">To Trieste centre →</text>
+            <text x="78" y="22" class="m-dir">↑ To Grignano</text>
+            <!-- north arrow -->
+            <g transform="translate(756 52)">
+              <circle r="22" fill="#FFFFFF" stroke="#14143A" stroke-width="1.5"/>
+              <path d="M 0 -14 L 7 8 L 0 3 L -7 8 Z" fill="#14143A"/>
+              <text y="-27" text-anchor="middle" class="m-n">N</text>
+            </g>
+          </svg>
+          <figcaption>Schematic map of the Miramare campus, not to scale. The meeting room will be announced later.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- TO TRIESTE -->
+    <!-- GETTING TO TRIESTE -->
     <section id="to-trieste" class="section alt">
-      <div class="wrap">
+      <div class="wrap info">
         <h2 class="section-title">Getting to Trieste</h2>
-        <div class="cards">
-          <article class="card">
-            <h3>By plane</h3>
-            <p><strong>Recommended: Venice Marco Polo (VCE)</strong>, the main international airport in the area.</p>
-            <p>Other airports within about 200&nbsp;km:</p>
+
+        <div class="block">
+          <h3>By plane</h3>
+          <div>
+            <p class="tag">Suggested airports</p>
             <ul class="plain">
-              <li>Trieste (TRS), about 50&nbsp;km from the city</li>
-              <li>Ljubljana (LJU)</li>
-              <li>Treviso (TSF), served by low-cost airlines</li>
+              <li><a href="https://www.veneziaairport.it/en/" target="_blank" rel="noopener"><strong>Venice Marco Polo (VCE)</strong> ↗</a>: the main international airport in the area.</li>
+              <li><a href="https://triesteairport.it/en/" target="_blank" rel="noopener"><strong>Trieste Airport (TRS)</strong> ↗</a>: the city's own airport, about 50&nbsp;km from Trieste.</li>
             </ul>
-          </article>
-          <article class="card">
-            <h3>From Venice or Treviso by train</h3>
-            <ol class="plain steps">
-              <li><strong>ATVO bus</strong> from the airport to <strong>Venezia Mestre</strong> railway station (about €10).</li>
-              <li><strong>Train</strong> from Venezia Mestre to <strong>Trieste Centrale</strong> (about €14). Trains run roughly every hour and take about 2&nbsp;h; some take nearly 3&nbsp;h via Udine.</li>
+            <p class="tag muted">Other options</p>
+            <ul class="plain">
+              <li><a href="https://www.lju-airport.si/en/" target="_blank" rel="noopener"><strong>Ljubljana (LJU)</strong> ↗</a></li>
+              <li><a href="https://www.trevisoairport.it/en/" target="_blank" rel="noopener"><strong>Treviso (TSF)</strong> ↗</a>, served by low-cost airlines</li>
+            </ul>
+            <p class="small">All these airports are within about 200&nbsp;km of Trieste.</p>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3>From Venice or Treviso to Trieste</h3>
+          <div>
+            <p class="tag">By bus + train</p>
+            <ol class="route">
+              <li><a href="https://www.atvo.it/en-mestre.html" target="_blank" rel="noopener"><strong>ATVO bus</strong> ↗</a> from the airport to <strong>Venezia Mestre</strong> railway station, about €10.</li>
+              <li><a href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener"><strong>Train</strong> (Trenitalia) ↗</a> from Venezia Mestre to <strong>Trieste Centrale</strong>, about €14. Trains run roughly every hour and take about 2&nbsp;h; some take nearly 3&nbsp;h via Udine.</li>
             </ol>
-            <p>Timetables and tickets: <a href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener">Trenitalia ↗</a></p>
-          </article>
-          <article class="card">
-            <h3>By bus or shuttle</h3>
-            <p>Direct connections to Trieste, shared or private:</p>
+            <p class="tag">By bus or shuttle</p>
             <ul class="plain">
-              <li><a href="https://shop.global.flixbus.com/" target="_blank" rel="noopener">FlixBus ↗</a></li>
-              <li><a href="https://www.goopti.com/en/" target="_blank" rel="noopener">GoOpti ↗</a> (shared or private shuttle)</li>
+              <li><a href="https://shop.global.flixbus.com/" target="_blank" rel="noopener"><strong>FlixBus</strong> ↗</a>: direct buses to Trieste.</li>
+              <li><a href="https://www.goopti.com/en/" target="_blank" rel="noopener"><strong>GoOpti</strong> ↗</a>: shared or private shuttle.</li>
             </ul>
-          </article>
-          <article class="card wide">
-            <h3>From Trieste Airport</h3>
-            <p>The airport is about 50&nbsp;km from Trieste.</p>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3>From Trieste Airport</h3>
+          <div>
             <ul class="plain">
-              <li><strong>Bus G51</strong>: about 50&nbsp;min, €5, operated by <a href="https://www.aptgorizia.it/collegamenti-per-l-aeroporto/" target="_blank" rel="noopener">APT Gorizia ↗</a> (website in Italian and Slovenian only). It stops at <strong>Grignano</strong>, close to IFPU and the Adriatico Guesthouse, and at the central Trieste bus station.</li>
-              <li><strong>Regional train</strong> to Trieste Centrale: roughly every 15&nbsp;min, about 30&nbsp;min.</li>
+              <li><a href="https://www.aptgorizia.it/collegamenti-per-l-aeroporto/" target="_blank" rel="noopener"><strong>Bus G51</strong> (APT Gorizia) ↗</a>: about 50&nbsp;min, €5. It stops at <strong>Grignano</strong>, close to IFPU and the Adriatico Guesthouse, and at the central Trieste bus station. <span class="small">The APT website is in Italian and Slovenian only.</span></li>
+              <li><a href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener"><strong>Regional train</strong> (Trenitalia) ↗</a> from the airport station to Trieste Centrale: roughly every 15&nbsp;min, about 30&nbsp;min.</li>
             </ul>
-          </article>
-          <article class="card">
-            <h3>Tip</h3>
-            <p>If you are staying at the Adriatico Guesthouse and landing in Trieste, bus G51 stops at Grignano, close to the guesthouse, so you don't need to go through the city centre.</p>
-          </article>
+          </div>
+        </div>
+
+        <div class="block highlight">
+          <h3>Getting around in Italy</h3>
+          <div>
+            <p>If you are travelling from elsewhere in Italy, the train is usually the easiest option: Trieste Centrale is well connected, often with a change at Venezia Mestre. Check timetables and book on <a href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener"><strong>Trenitalia</strong> ↗</a>.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- TO IFPU -->
+    <!-- GETTING TO IFPU -->
     <section id="to-ifpu" class="section">
-      <div class="wrap">
+      <div class="wrap info">
         <h2 class="section-title">Getting to IFPU</h2>
         <p class="note">From central Trieste to the Miramare campus.</p>
-        <div class="cards">
-          <article class="card">
-            <h3>Bus</h3>
-            <p><a href="https://www.triestetrasporti.it/it/trasporto-pubblico/linee-orari/linea-6" target="_blank" rel="noopener">Line 6 ↗</a> (Trieste Trasporti) from the city centre towards Grignano / Miramare.</p>
-          </article>
-          <article class="card">
-            <h3>Train</h3>
-            <p>Regional trains towards Venice stop at <strong>Miramare</strong>, close to the campus.</p>
-          </article>
-          <article class="card">
-            <h3>Taxi</h3>
-            <p>About €15 one way. <a href="https://www.radiotaxitrieste.it/" target="_blank" rel="noopener">Radio Taxi Trieste ↗</a></p>
-          </article>
+
+        <div class="block">
+          <h3>Bus</h3>
+          <div>
+            <p><a href="https://www.triestetrasporti.it/it/trasporto-pubblico/linee-orari/linea-6" target="_blank" rel="noopener"><strong>Line 6</strong> (Trieste Trasporti) ↗</a> from the city centre towards Grignano / Miramare. The stops on Viale Miramare are a short walk from IFPU (see the map).</p>
+            <p>Tickets: <strong>€1.40</strong> for 60 minutes, <strong>€3.10</strong> for a day.</p>
+          </div>
         </div>
-        <p class="fare">Local tickets: <strong>€1.40</strong> for 60 minutes, <strong>€3.10</strong> for a day.</p>
+
+        <div class="block">
+          <h3>Train</h3>
+          <div>
+            <p>Regional trains towards Venice stop at <strong>Miramare</strong> station, less than 10 minutes from Trieste Centrale, about <strong>€2</strong> one way.</p>
+            <p class="warn"><strong>Only a few regional trains a day stop at Miramare</strong>: check the timetable on <a href="https://www.trenitalia.com/en.html" target="_blank" rel="noopener">Trenitalia ↗</a> before you go.</p>
+          </div>
+        </div>
+
+        <div class="block">
+          <h3>Taxi</h3>
+          <div>
+            <p>About <strong>€15</strong> one way from the city centre. <a href="https://www.radiotaxitrieste.it/" target="_blank" rel="noopener">Radio Taxi Trieste ↗</a></p>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- ACCOMMODATION -->
     <section id="accommodation" class="section alt">
-      <div class="wrap narrow">
+      <div class="wrap info">
         <h2 class="section-title">Accommodation</h2>
         <p>A limited number of participants can have full accommodation covered, either at the <a href="https://www.ictp.it/building/adriatico-guesthouse" target="_blank" rel="noopener">Adriatico Guesthouse ↗</a> on the ICTP campus by the sea, close to IFPU, or at hotels in the city centre.</p>
-        <p>IFPU also provides daily meals. Participants cover their own travel. Priority for support is given to early-career researchers and to scientists based outside Italy.</p>
-        <p>For visa invitation letters or any question about travel and accommodation, please <a href="#contact">contact the organizers</a>.</p>
-        <p class="small">Prices and timetables are indicative: please check them before travelling.</p>
+        <p class="small">Prices and timetables on this page are indicative: please check them before travelling.</p>
       </div>
     </section>
   </main>
@@ -157,7 +254,7 @@
     </div>
   </footer>
 
-  <script src="data.js?v=202611292100"></script>
-  <script src="script.js?v=202611292100"></script>
+  <script src="data.js?v=202611292230"></script>
+  <script src="script.js?v=202611292230"></script>
 </body>
 </html>
