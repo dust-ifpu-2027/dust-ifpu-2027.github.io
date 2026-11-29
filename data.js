@@ -49,7 +49,7 @@ window.SITE = {
 
   // Abstract submission
   abstracts: {
-    deadline: "",   // e.g. "15 January 2027"
+    deadline: "20 December 2026",
     formUrl: ""     // e.g. a Google Form link
   },
 
