@@ -66,7 +66,7 @@ window.SITE = {
       { title: "Discussion on dust and AGN", type: "discussion" }
     ]},
     { day: "Wednesday", date: "3 March", sessions: [
-      { title: "Talks on dust simulations at high z", type: "talk" },
+      { title: "Talks on dust simulations", type: "talk" },
       { title: "Discussion on simulations and observations", type: "discussion" }
     ]},
     { day: "Thursday", date: "4 March", sessions: [
