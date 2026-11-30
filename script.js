@@ -45,7 +45,7 @@
       var li = el("li"); li.appendChild(tbd("The list of participants will be published soon.")); pl.appendChild(li);
     } else {
       S.participants.forEach(function (p) {
-        var li = el("li");
+        var li = el("li", p && p.organizer ? "organizer" : null);
         if (typeof p === "string") { li.appendChild(el("span", "name", p)); }
         else {
           li.appendChild(el("span", "name", p.name));

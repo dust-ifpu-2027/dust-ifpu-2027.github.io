@@ -41,10 +41,10 @@ window.SITE = {
     { name: "Laura Sommovigo",         affiliation: "Columbia University" },
     { name: "Aswin Vijayan",           affiliation: "University of Sussex" },
     { name: "Joris Witstok",           affiliation: "Cosmic Dawn Center (DAWN), Copenhagen" },
-    // Organizers, listed at the end
-    { name: "Max Parente",             affiliation: "University of Florida" },
-    { name: "Roberta Tripodi",         affiliation: "INAF – Osservatorio Astronomico di Roma" },
-    { name: "Darko Donevski",          affiliation: "National Centre for Nuclear Research, Warsaw" }
+    // Organizers, listed at the end in smaller type (alphabetical among themselves)
+    { name: "Darko Donevski",          affiliation: "National Centre for Nuclear Research, Warsaw", organizer: true },
+    { name: "Max Parente",             affiliation: "University of Florida", organizer: true },
+    { name: "Roberta Tripodi",         affiliation: "INAF – Osservatorio Astronomico di Roma", organizer: true }
   ],
 
   // Abstract submission
