@@ -197,9 +197,6 @@ a:hover { color: var(--navy); }
 .local-head { margin-top: 36px; }
 .people.names { columns: 2; column-gap: 32px; }
 .people.names li { break-inside: avoid; padding: 8px 0; }
-.people.names li.organizer { padding: 6px 0; }
-.people.names li.organizer .name { font-size: .88rem; font-weight: 500; }
-.people.names li.organizer .aff { font-size: .8rem; }
 @media (max-width: 520px) { .people.names { columns: 1; } }
 
 /* placeholders: visible on purpose until filled in */

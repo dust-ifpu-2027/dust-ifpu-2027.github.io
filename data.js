@@ -35,13 +35,13 @@ window.SITE = {
     { name: "Ambra Nanni",             affiliation: "National Centre for Nuclear Research, Warsaw" },
     { name: "Lorenzo Napolitano",      affiliation: "INAF – Osservatorio Astronomico di Roma" },
     { name: "Lara Pantoni",            affiliation: "Ghent University" },
-    { name: "Curro Rodríguez-Montero", affiliation: "Kavli Institute for Cosmological Physics, University of Chicago" },
+    { name: "Francisco Rodríguez-Montero", affiliation: "Kavli Institute for Cosmological Physics, University of Chicago" },
     { name: "Lucie Rowland",           affiliation: "Leiden Observatory" },
     { name: "Irene Shivaei",           affiliation: "Centro de Astrobiología (CAB), Madrid" },
     { name: "Laura Sommovigo",         affiliation: "Columbia University" },
     { name: "Aswin Vijayan",           affiliation: "University of Sussex" },
     { name: "Joris Witstok",           affiliation: "Cosmic Dawn Center (DAWN), Copenhagen" },
-    // Organizers, listed at the end in smaller type (alphabetical among themselves)
+    // Organizers, listed at the end (alphabetical among themselves)
     { name: "Darko Donevski",          affiliation: "National Centre for Nuclear Research, Warsaw", organizer: true },
     { name: "Max Parente",             affiliation: "University of Florida", organizer: true },
     { name: "Roberta Tripodi",         affiliation: "INAF – Osservatorio Astronomico di Roma", organizer: true }
