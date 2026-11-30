@@ -2,7 +2,7 @@
 
 Website of the IFPU focus week *"Navigating the Dusty Mysteries of the Universe: from early epochs to cosmic noon"*, Trieste, 1–5 March 2027.
 
-Served with GitHub Pages from the `main` branch: plain HTML/CSS/JS, no build step.
+Live at https://dust-ifpu-2027.github.io/ — served with GitHub Pages from the `main` branch: plain HTML/CSS/JS, no build step.
 
 ## Where things are
 
