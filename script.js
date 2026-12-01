@@ -72,6 +72,7 @@
   if (A.formUrl) {
     var a = el("a", null, "Open the submission form ↗");
     a.href = A.formUrl; a.target = "_blank"; a.rel = "noopener";
+    a.setAttribute("data-goatcounter-click", "click-abstract-form");
     fill("abs-form", a);
     var sb = document.getElementById("btn-submit");
     if (sb) { sb.href = A.formUrl; sb.target = "_blank"; sb.rel = "noopener"; }
