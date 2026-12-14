@@ -52,7 +52,7 @@ window.SITE = {
 
   // Abstract submission
   abstracts: {
-    deadline: "20 December 2026",
+    deadline: "15 December 2026",
     formUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdl4nVQ4f4L2wVCw9OXldXq5Byf5LqvBa9NielTknDBiiQ3Ng/viewform"
   },
 
