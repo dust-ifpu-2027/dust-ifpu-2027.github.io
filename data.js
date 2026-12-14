@@ -25,6 +25,7 @@ window.SITE = {
   // Participants, in alphabetical order by surname, organizers at the end: { name, affiliation }
   participants: [
     { name: "Hiddo Algera",            affiliation: "ASIAA, Taipei" },
+    { name: "Leindert Boogaard",       affiliation: "Leiden Observatory" },
     { name: "Ilse De Looze",           affiliation: "Ghent University" },
     { name: "Andreas Faisst",          affiliation: "Caltech / IPAC" },
     { name: "Ismael García-Bernete",   affiliation: "Centro de Astrobiología (CAB), Madrid" },
